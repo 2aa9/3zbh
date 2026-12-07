@@ -1,5 +1,7 @@
 # 3zbh — عزبتك، قدامك
 
+3zbh (عزبة) is an offline-first farm workflow prototype that connects an Arabic owner dashboard with an Urdu worker view in the same browser.
+
 A rebuilt, Arabic/Urdu, offline-first farm workspace. No build dependencies, CDN scripts, accounts or database setup are required to use this version.
 
 ## Owner ↔ worker workspace
